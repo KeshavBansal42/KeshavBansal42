@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="136" viewBox="0 0 264 136" role="img" aria-labelledby="title desc">
+<title id="title">Rialto</title><desc id="desc">A little order book that keeps track of the best bid and ask as orders change. C++20 · CMake</desc>
+<style>
+  @media (prefers-color-scheme: light) {
+    .card { fill: #ffffff; stroke: #d0d7de; }
+    .heading { fill: #1f2328; }
+    .description { fill: #424a53; }
+    .stack { fill: #59636e; }
+    .icon [fill="#d8acf5"] { fill: #7844a5; }
+    .icon [stroke="#d8acf5"] { stroke: #7844a5; }
+  }
+</style>
+<rect class="card" x=".5" y=".5" width="263" height="135" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g class="icon" transform="translate(21 0)"><path d="M185 35h9v-5h8v-7h6m2 0h8v-6h10" fill="none" stroke="#d8acf5" stroke-width="2"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<text class="heading" x="16" y="39" font-size="18" fill="#f0f6fc" font-weight="bold">Rialto</text>
+<text class="description" x="16" y="67" font-size="12" fill="#c9d1d9" >A little order book that keeps track of</text>
+<text class="description" x="16" y="85" font-size="12" fill="#c9d1d9" >the best bid and ask as orders change.</text>
+<text class="stack" x="16" y="116" font-size="12" fill="#8b949e" >C++20 · CMake</text>
+</g></svg>

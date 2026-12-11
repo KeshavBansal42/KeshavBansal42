@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="136" viewBox="0 0 264 136" role="img" aria-labelledby="title desc">
+<title id="title">Lords of Larceny</title><desc id="desc">Build up your village, train an army, and take it into battle. TypeScript · PixiJS · Go</desc>
+<style>
+  @media (prefers-color-scheme: light) {
+    .card { fill: #ffffff; stroke: #d0d7de; }
+    .heading { fill: #1f2328; }
+    .description { fill: #424a53; }
+    .stack { fill: #59636e; }
+    .icon [fill="#ffbc72"] { fill: #8a4b0a; }
+    .icon [stroke="#ffbc72"] { stroke: #8a4b0a; }
+  }
+</style>
+<rect class="card" x=".5" y=".5" width="263" height="135" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g class="icon" transform="translate(28 0)"><path d="M193 38V20h5v5h5v-5h5v5h5v-5h5v18z" fill="none" stroke="#ffbc72" stroke-width="2"/></g>
+<g font-family="DejaVu Sans, sans-serif">
+<text class="heading" x="16" y="39" font-size="18" fill="#f0f6fc" font-weight="bold">Lords of Larceny</text>
+<text class="description" x="16" y="67" font-size="12" fill="#c9d1d9" >Build up your village, train an army,</text>
+<text class="description" x="16" y="85" font-size="12" fill="#c9d1d9" >and take it into battle.</text>
+<text class="stack" x="16" y="116" font-size="12" fill="#8b949e" >TypeScript · PixiJS · Go</text>
+</g></svg>
